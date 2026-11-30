@@ -1,6 +1,6 @@
 # Lukas Jasinskas
 
-I’m a telecom project engineer building software for mobile network rollouts. I’ve worked on towers, led installation crews, and prepared technical site survey reports (TSSRs) and bills of quantities (BOQs) for rollouts in Norway.
+I’m a telecom project engineer building software for mobile network rollouts. 
 
 ## Pylaros
 
